@@ -1,0 +1,21 @@
+# Inicializar git (se ainda não estiver)
+git init
+
+# Adicionar todos os arquivos
+git add .
+
+# Fazer commit
+git commit -m "feat: Sistema completo de gestão financeira
+
+- Gestão pessoal e empresarial
+- Módulo de operação completo
+- Dashboards e métricas
+- OCR de notas fiscais
+- Sistema de autenticação"
+
+# Adicionar remote (SUBSTITUA pela sua URL)
+git remote add origin https://github.com/SEU-USUARIO/gestao-financeira-pessoal.git
+
+# Push
+git branch -M main
+git push -u origin main
